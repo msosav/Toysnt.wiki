@@ -1,5 +1,3 @@
-# Entregas
-
 ## Logo
 
 ## Modelo verbal
