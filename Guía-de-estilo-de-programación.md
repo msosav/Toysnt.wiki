@@ -8,7 +8,7 @@ Para usar Laravel Pint en el proyecto basta con usar este comando en la consola
 
 ## Blade
 
-## Acceso a campos de $viewData
+### Acceso a campos de $viewData
 
 Se debe usar la comilla simple
 
