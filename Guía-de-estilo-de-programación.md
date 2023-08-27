@@ -36,7 +36,7 @@ Para el if y el else se debe identar así
 
 El foreach se debe identar así
 
-````blade
+```blade
 @foreach ()
     <div>
         <p>Lorem ipsum</p>
