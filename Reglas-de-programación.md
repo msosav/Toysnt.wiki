@@ -2,7 +2,7 @@
 
 1. A cada tarea se le debe asignar una issue
 2. Cada tarea debe tener en la descripción una serie de subtareas que necesitan cumplirse para logar la tarea más grande
-3. Cada tarea debe tener una branch asociada, y el nombre de la rama será [NombreDeLaClase]-[Tarea] ej. `Home-plantilla-vistas`
+3. A cada issue se le tiene que linkear una branch (la referente a la clase que se trabaja)
 
 ## Reglas para los controladores
 
@@ -14,6 +14,7 @@
 
 1. No usar un un setter para el id
 2. Definir los atributos de la clase en un comentario de este estilo
+
    ```php
 
     /**
@@ -31,6 +32,7 @@
 1. Todas las vistas que no sean de administrador deben extender del layout app
 2. Todas las vistas deben ser de blade
 3. No abrir y cerrar etiquetas PHP en las vistas
+4. Cuando se acceden a los elementos de un objeto se debe usar los getters ej. `$toy->getId()`
 
 ## Reglas para las rutas
 
