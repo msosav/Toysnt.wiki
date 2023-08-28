@@ -1,10 +1,11 @@
 ## Logo
 
+![Logo Toysnt](https://github.com/msosav/Toysnt/assets/85181687/4a46a656-b178-4c20-9c90-2bb13c4e754a)
+
 ## Modelo verbal
 
 ## Diagrama de clases
 
-![Diagrama de clases](https://github.com/msosav/Toysnt/assets/85181687/4ef79650-f89d-456d-ab4e-660e29377522 "Diagrama de clases")
-
+![Diagrama_de_clases](https://github.com/msosav/Toysnt/assets/85181687/f13d3d6c-dbc0-4036-8513-89eb75fd8375)
 
 ## Diagrama de arquitectura
