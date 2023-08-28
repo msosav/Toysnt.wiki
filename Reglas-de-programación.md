@@ -1,7 +1,5 @@
 ## Reglas para el repositorio
 
-### Crear una tarea
-
 1. A cada tarea se ke debe asignar una issue
 2. Cada tarea debe tener en la descripción una serie de subtareas que necesitan cumplirse para logar la tarea más grande
 3. Cada tarea debe tener una branch asociada, y el nombre de la rama será [NombreDeLaClase]-[Tarea] ej. `Home-plantilla-vistas`
@@ -16,7 +14,6 @@
 
 1. No usar un un setter para el id
 2. Definir los atributos de la clase en un comentario de este estilo
-
    ```php
 
     /**
