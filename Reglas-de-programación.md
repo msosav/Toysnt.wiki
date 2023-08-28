@@ -34,5 +34,5 @@
 
 ## Reglas para las rutas
 
-1. Toda ruta debe estar asociada a un controlador
+1. Toda ruta debe estar asociada a un método de un controlador
 2. No usar funciones en las rutas
