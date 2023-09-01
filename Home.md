@@ -1,6 +1,6 @@
 # Toysn't
 
-Toysn't es una tienda online en la que puedes o comprar juguetes o destruirlos con técnicas como dinamita o ácido.
+Toysn't es una tienda online en la que puedes comprar juguetes y destruirlos con diferentes técnicas que satisfagan los deseos del usuario de liberar su insatisfacción con alguno de estos juguetes.
 
 Esta es realizada por Camilo Palacio, Miguel Sosa y Esteban Trujillo
 
