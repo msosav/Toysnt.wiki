@@ -3,6 +3,7 @@
 1. A cada tarea se le debe asignar una issue
 2. Cada tarea debe tener en la descripción una serie de subtareas que necesitan cumplirse para logar la tarea más grande
 3. A cada issue se le tiene que linkear una branch (la referente a la clase que se trabaja)
+4. Todos los commit tienen que ser en español
 
 ## Reglas para los controladores
 
@@ -34,6 +35,7 @@
 3. No abrir y cerrar etiquetas PHP en las vistas
 4. Cuando se acceden a los elementos de un objeto se debe usar los getters ej. `$toy->getId()`
 5. Todos los elementos de las vistas deben ser de bootstrap para que la página sea 100% responsive
+6. Todos los textos deben ir en lang
 
 ## Reglas para las rutas
 
