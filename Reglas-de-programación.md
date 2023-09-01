@@ -33,6 +33,7 @@
 2. Todas las vistas deben ser de blade
 3. No abrir y cerrar etiquetas PHP en las vistas
 4. Cuando se acceden a los elementos de un objeto se debe usar los getters ej. `$toy->getId()`
+5. Todos los elementos de las vistas deben ser de bootstrap para que la página sea 100% responsive
 
 ## Reglas para las rutas
 
