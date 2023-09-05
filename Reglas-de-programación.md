@@ -1,9 +1,8 @@
 ## Reglas para el repositorio
 
 1. A cada tarea se le debe asignar una issue
-2. Cada tarea debe tener en la descripción una serie de subtareas que necesitan cumplirse para logar la tarea más grande
-3. A cada issue se le tiene que linkear una branch (la referente a la clase que se trabaja)
-4. Todos los commit tienen que ser en español
+2. A cada issue se le tiene que linkear una branch
+3. Todos los commit tienen que ser en español
 
 ## Reglas para los controladores
 
@@ -30,7 +29,7 @@
 
 ## Reglas para las vistas
 
-1. Todas las vistas que no sean de administrador deben extender del layout app
+1. Todas las vistas que no sean de administrador y login deben extender del layout app
 2. Todas las vistas deben ser de blade
 3. No abrir y cerrar etiquetas PHP en las vistas
 4. Cuando se acceden a los elementos de un objeto se debe usar los getters ej. `$toy->getId()`
