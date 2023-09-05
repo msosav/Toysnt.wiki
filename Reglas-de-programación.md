@@ -1,8 +1,9 @@
 ## Reglas para el repositorio
 
 1. A cada tarea se le debe asignar una issue
-2. A cada issue se le tiene que linkear una branch
+2. A cada issue se le tiene que linkear una branch con la siguiente estructura Clase-NombreDeLaTarea ej. `Admin-plantilla-vistas`
 3. Todos los commit tienen que ser en español
+4. Cada issue debe tener tags
 
 ## Reglas para los controladores
 
