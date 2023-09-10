@@ -6,6 +6,6 @@
 
 ## Diagrama de clases
 
-![Diagrama_de_clases](https://github.com/msosav/Toysnt/assets/85181687/f13d3d6c-dbc0-4036-8513-89eb75fd8375)
+![Diagrama_de_clases](https://github.com/msosav/Toysnt/assets/85181687/a46544fb-96da-442d-a6fd-1f8aea902add)
 
 ## Diagrama de arquitectura
