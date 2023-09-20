@@ -4,8 +4,13 @@
 
 ## Modelo verbal
 
+
+
 ## Diagrama de clases
 
-![Diagrama_de_clases](https://github.com/msosav/Toysnt/assets/85181687/a46544fb-96da-442d-a6fd-1f8aea902add)
+![DiagramaDeClases-Page-1 drawio](https://github.com/msosav/Toysnt/assets/85181687/2a29a0f4-100c-43b8-b3e4-0cac2d26cb84)
 
 ## Diagrama de arquitectura
+
+![DAIS drawio](https://github.com/msosav/Toysnt/assets/85181687/a17574c3-4e6e-4d1f-8cf2-8748d4317a1a)
+
