@@ -1,6 +1,6 @@
 ## Pantallazo 1
 
-![image](https://github.com/msosav/Toysnt/assets/85181687/ee21d34e-dd7e-43de-8d33-8cf7bc31d5a3)
+![image](https://github.com/msosav/Toysnt/assets/85181687/98506151-00fa-4a63-b240-2f8cca85b609)
 
 ## Pantallazo 2
 
