@@ -10,7 +10,7 @@ Ofrecemos la gratificante posibilidad de ver cómo los juguetes de tu infancia s
 
 ## Diagrama de clases
 
-![DiagramaDeClases-Page-1 drawio](https://github.com/msosav/Toysnt/assets/85181687/2a29a0f4-100c-43b8-b3e4-0cac2d26cb84)
+![DiagramaDeClases-Page-1 drawio](https://github.com/msosav/Toysnt/assets/85181687/a9793512-0d0d-4631-a510-0dbdb87fa863)
 
 ## Diagrama de arquitectura
 
