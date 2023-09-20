@@ -21,7 +21,7 @@
    ```php
    public function update(string $id): View {}
    ```
-6. Si se mandará algo a la vista, debe ser medio por `$viewData` que es un arreglo
+6. Si se mandará algo a la vista, debe ser medio por `$viewData` que es un arreglo, a no ser de que sean datos en sesión (alertas)
 
 ## Reglas para los modelos
 
@@ -55,6 +55,7 @@
    ```php
    public function getToyId(): string {}
    ```
+6. Se deben hacer los getters a `created_at` y a `updated_at`
 
 ## Reglas para las vistas
 
