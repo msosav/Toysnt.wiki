@@ -4,7 +4,7 @@
 
 ## Modelo verbal
 
-
+Este proyecto se enfoca en vender
 
 ## Diagrama de clases
 
