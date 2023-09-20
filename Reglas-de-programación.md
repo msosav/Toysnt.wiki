@@ -56,6 +56,7 @@
    public function getToyId(): string {}
    ```
 6. Se deben hacer los getters a `created_at` y a `updated_at`.
+7. Los atributos tienen que tener coherencia con el diagrama de clases.
 
 ## Reglas para las vistas
 
