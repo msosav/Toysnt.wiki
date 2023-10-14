@@ -14,10 +14,9 @@ Ofrecemos la gratificante posibilidad de ver cómo los juguetes de tu infancia s
 
 ## Diagrama de arquitectura
 
-![DAIS drawio](https://github.com/msosav/Toysnt/assets/85181687/82302741-532a-44c8-9edc-117ac563389e)
+![Diagrama de arquitectura](https://github.com/msosav/Toysnt/assets/85181687/289aadd8-bda0-4ea3-972a-a12463ea2c43)
 
 ### Dependencias
 
-![DAIS2 drawio](https://github.com/msosav/Toysnt/assets/85181687/a45f0863-5a84-4eff-bdcd-9c7889ce05c9)
-
+![Diagrama de arquitectura ampliado](https://github.com/msosav/Toysnt/assets/85181687/3d5e7729-5686-4bca-be2f-8c9b9bb4f707)
 
