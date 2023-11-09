@@ -1,27 +1,53 @@
-## Reglas para el repositorio
+## Repository rules
+### General rules
 
-1. A cada tarea se le debe asignar una issue.
-2. A cada issue se le tiene que linkear una branch con la siguiente estructura Clase-NombreDeLaTarea ej. `Admin-plantilla-vistas`.
-3. Todos los commit tienen que ser en español.
-4. Cada issue debe tener tags.
 
-## Reglas para los controladores
+* Task management will be done from GitHub Projects.
 
-1. Se nombrarán con PascalCase ej. `UserController.php`.
-2. No hacer echo en un controlador.
-3. Las funciones se deben nombrar con cammelCase ej.
-   ```php
-   public function updateToy(string $id){}
-   ```
-4. Los parametros deben tener el tipo ej. 
-   ```php
-   public function update(string $id){}
-   ```
-5. Las funciones deben tener tipo de retorno ej.
-   ```php
+
+* All issues must be related to a branch.
+
+
+### Branch rules
+
+
+* The structure to be used will be the following: `[type]/[description]` e.g. `feature/search-products`.
+
+
+* The types to be used will be the following:
+
+
+  * **feature:** Branches with the `feature/` prefix are used to develop new functionality or features in the project. Example `feature/add-comments`.
+
+
+  * **fix:** Branches with the prefix "fix/" are used to fix bugs or problems in existing code. Example `fix/correct-authentication`.
+
+
+### Commit rules
+
+
+* The structure to be used will be the following: `[Verb] [description]` e.g. `Implement product search`.
+
+
+* The verbs to be used will be the following:
+
+  * **Implement:** is used when you are adding a new functionality or feature that did not previously exist in the project. Example `Implement product search`.
+
+  * **Fix:** is used when fixing an error or bug in existing code. This may include fixing bugs, fixing unexpected behavior, or making adjustments to make the code work correctly. Example `Fix validation error in registration form`.
+
+  * **Delete:** is used when you are removing code, files or functionality from your project. This may be necessary if you are cleaning up obsolete code, getting rid of features that are no longer needed, or performing a major refactoring. Example `Remove deprecated authentication function`.
+
+  * **Update:** is used when you are making changes that do not fall directly into the categories of fix, deploy or remove, but are still modifying existing code in some way. These can be dependency updates, performance improvements, design changes, among others. Example `Updating third party libraries to fix vulnerabilities`.
+
+## Rules for controllers
+
+* Names will be with PascalCase e.g. `UserController.php`.
+* Do not echo in a controller.
+* Functions must be named with cammelCase, must have return type and if there are parameter what type are they.
+   ````php
    public function update(string $id): View {}
    ```
-6. Si se mandará algo a la vista, debe ser medio por `$viewData` que es un arreglo, a no ser de que sean datos en sesión (alertas).
+* If something will be sent to the view, it must be mediated by `$viewData` which is an array, unless it is session data (alerts).
 
 ## Reglas para los modelos
 
