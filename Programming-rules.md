@@ -43,68 +43,64 @@
 
 * Names will be with PascalCase e.g. `UserController.php`.
 * Do not echo in a controller.
-* Functions must be named with cammelCase, must have return type and if there are parameter what type are they.
-   ````php
+* Methods must be named with cammelCase, must have return type and if there are parameters what type are they.
+
+   ```php
    public function update(string $id): View {}
    ```
 * If something will be sent to the view, it must be mediated by `$viewData` which is an array, unless it is session data (alerts).
 
-## Reglas para los modelos
+## Rules for models
 
-1. No usar un un setter para el id.
-2. Definir los atributos de la clase en un comentario de este estilo:
+* Do not use a setter for the id.
+* Define the class attributes in a comment of this style:
 
    ```php
 
     /**
      * TOY ATTRIBUTES
-     * $this->attributes['id'] - string - contains the pet primary key (id)
-     * $this->attributes['model'] - string - contains the toy model
-     * $this->attributes['image'] - string - contains the toy image path
-     * $this->attributes['description'] - string - contains the toy description
-     * $this->attributes['price'] - float - contains the toy price
+     * $this->attributes['id'] - string - contains the primary key of the pet (id)
+     * $this->attributes['model'] - string - contains the model of the toy
+     * $this->attributes['image'] - string - contains path to the toy image
+     * $this->attributes['description'] - string - contains toy description
+     * $this->attributes['price'] - float - contains price of the toy
      * $this->attributes['stock'] - int - contains the toy stock
-     * $this->attributes['created_at'] - string - contains when the toy was created
+     * $this->attributes['created_at'] - string - contains the date of toy creation
      * $this->attributes['updated_at'] - string - contains when the toy was updated
      */
 
    ```
-3. Todos los métodos se deben nombrar con cammelCase ej.
+
+* All methods must be named with cammelCase, must have return type and if there are parameters what type are they.
+
    ```php
-   public function getToyId() {}
+   public function setToyId(string $id): void {}
    ```
-4. Los parametros deben tener el tipo ej. 
-   ```php
-   public function setToyId(string $id){}
-   ```
-5. Las funciones deben tener tipo de retorno ej.
-   ```php
-   public function getToyId(): string {}
-   ```
-6. Se deben hacer los getters a `created_at` y a `updated_at`.
-7. Los atributos tienen que tener coherencia con el diagrama de clases.
+* Getters must be made to `created_at` and `updated_at`.
+* Attributes have to be consistent with the class diagram.
 
-## Reglas para las vistas
+## Rules for views
 
-1. Todas las vistas de administrador extienden de `layouts.admin`.
-2. Todas las vistas de usuario deben extender de `layouts.app`.
-3. Todas las vistas deben ser de blade.
-4. No abrir y cerrar etiquetas PHP en las vistas.
-5. Cuando se acceden a los elementos de un objeto se debe usar los getters ej. `$toy->getId()`.
-6. Todos los elementos de las vistas deben ser de bootstrap para que la página sea 100% responsive.
-7. Todos los textos deben ir en lang.
-8. Todo se hará mediante los archivos CSS, no se ponen etiquetas `style`.
+* All administrator views extend from `layouts.admin`.
+* All user views must extend from `layouts.app`.
+* All views must be from blade.
+* Do not open and close PHP tags in the views.
+* When accessing the elements of an object you must use getters e.g. `$toy->getId()`.
+* All texts must be in lang.
+* Everything will be done through CSS files, no `style` tags.
 
-## Reglas para las rutas
+## Rules for routes
 
-1. Toda ruta debe estar asociada a un método de un controlador.
-2. No usar funciones en las rutas.
+* Every route must be associated with a method of a controller.
+* Do not use functions in routes.
 
-## Reglas para el CSS
-1. Todo lo referente a las vistas de admin se pondrá en `admin.css`.
-2. Todo lo referente a las vistas del usuario se pondrá en `app.css`.
-3. Todo lo referente a las tarjetas (de productos sobre todo) se pondrá en `card.css`.
+## Rules for CSS
 
-## Reglas para Lang
-1. Todo lo referente a las vistas de admin se pondrá en `admin.php` tanto en `es` como en `en`.
-2. Todo lo referente a las vistas del usuario se pondrá en `app.php` tanto en `es` como en `en`.
+* Everything related to admin views will be placed in `admin.css`.
+* Everything related to user views will be placed in `app.css`.
+* Everything related to the cards (mainly product cards) will be placed in `card.css`.
+
+## Rules for Lang
+
+* Everything concerning admin views will be placed in `admin.php` both in `en` and `es`.
+* Everything about user views will be put in `app.php` in both `en` and `en`.
