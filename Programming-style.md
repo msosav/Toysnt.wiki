@@ -4,7 +4,7 @@ Laravel Pint is a formatter that comes with the project, it checks things like s
 
 Before doing a commit, you must run the following command in the console (placing it in the project directory)
 
-````bash
+```bash
 ./vendor/bin/pint
 ```
 
