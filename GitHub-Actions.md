@@ -49,7 +49,7 @@ This GitHub Actions workflow is designed to build a Docker image and push it to 
       run: docker push msosav/toysnt
     ```
 
-## Laravel Lint GitHub Actions Workflow
+## Laravel Lint Workflow
 
 This GitHub Actions workflow checks the linting of a Laravel project. It runs on the main branch and ignores changes to the README.md file.
 
