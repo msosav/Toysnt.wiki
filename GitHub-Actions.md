@@ -68,3 +68,26 @@ This GitHub Actions workflow checks the linting of a Laravel project. It runs on
    ```yaml
    - name: Copy Project Code
      uses: actions/checkout@v3
+   ```
+
+2. **Setup PHP**
+   - Action: `shivammathur/setup-php@v2`
+   - Purpose: Set up PHP version 8.2.
+
+   ```yaml
+   - name: Setup PHP
+     uses: shivammathur/setup-php@v2
+     with:
+       php-version: '8.2'
+   ```
+
+3. **Copy .env**
+
+   - Purpose: Copy the .env.example file to .env if it doesn't exist.
+
+   ```yaml
+   - name: Copy .env
+     run: php -r "file_exists('.env') || copy('.env.example', '.env');"
+   ```
+
+4. 
