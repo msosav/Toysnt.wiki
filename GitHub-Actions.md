@@ -12,21 +12,22 @@ This GitHub Actions workflow is designed to build a Docker image and push it to 
 
 1. **Copy Project Code**
 
-   - Action: `actions/checkout@v3`
-   - Purpose: Checkout the project code from the repository.
+    - Action: `actions/checkout@v3`
+    - Purpose: Checkout the project code from the repository.
 
 2. **Docker Login**
 
-   - Action: Custom script
-   - Purpose: Log in to Docker Hub using provided secrets.
+    - Action: Custom script
+    - Purpose: Log in to Docker Hub using provided secrets.
 
-   ```yaml
-   - name: Docker login
-     env:
-       DOCKER_USER: ${{secrets.DOCKERHUB_USER}}
-       DOCKER_PASS: ${{secrets.DOCKERHUB_PASS}}
-     run: |
-       docker login -u $DOCKER_USER -p $DOCKER_PASS
+    ```yaml
+    - name: Docker login
+      env:
+        DOCKER_USER: ${{secrets.DOCKERHUB_USER}}
+        DOCKER_PASS: ${{secrets.DOCKERHUB_PASS}}
+      run: |
+        docker login -u $DOCKER_USER -p $DOCKER_PASS
+    ```
 
 3. **Build Docker Image**
 
@@ -62,32 +63,71 @@ This GitHub Actions workflow checks the linting of a Laravel project. It runs on
 
 1. **Copy Project Code**
 
-   - Action: `actions/checkout@v3`
-   - Purpose: Checkout the project code from the repository.
+    - Action: `actions/checkout@v3`
+    - Purpose: Checkout the project code from the repository.
 
-   ```yaml
-   - name: Copy Project Code
-     uses: actions/checkout@v3
-   ```
+    ```yaml
+    - name: Copy Project Code
+      uses: actions/checkout@v3
+    ```
 
 2. **Setup PHP**
-   - Action: `shivammathur/setup-php@v2`
-   - Purpose: Set up PHP version 8.2.
 
-   ```yaml
-   - name: Setup PHP
-     uses: shivammathur/setup-php@v2
-     with:
-       php-version: '8.2'
-   ```
+    - Action: `shivammathur/setup-php@v2`
+    - Purpose: Set up PHP version 8.2.
+
+    ```yaml
+    - name: Setup PHP
+      uses: shivammathur/setup-php@v2
+      with:
+        php-version: "8.2"
+    ```
 
 3. **Copy .env**
 
-   - Purpose: Copy the .env.example file to .env if it doesn't exist.
+    - Purpose: Copy the .env.example file to .env if it doesn't exist.
 
-   ```yaml
-   - name: Copy .env
-     run: php -r "file_exists('.env') || copy('.env.example', '.env');"
-   ```
+    ```yaml
+    - name: Copy .env
+      run: php -r "file_exists('.env') || copy('.env.example', '.env');"
+    ```
 
-4. 
+4. Install Dependencies
+
+    - Purpose: Install project dependencies using Composer.
+
+    ```yaml
+    - name: Install Dependencies
+      run: composer install -q --no-ansi --no-interaction --no-scripts --no-progress --prefer-dist
+    ```
+
+5. Generate Key
+
+    - Purpose: Generate the Laravel application key.
+
+    ```yaml
+    - name: Generate key
+      run: php artisan key:generate
+    ```
+
+6. Execute Laravel Pint
+
+    - Purpose: Run the Laravel Pint linting tool.
+
+    ```yaml
+    - name: Execute Laravel Pint
+      run: vendor/bin/pint
+    ```
+
+7. Commit and Push Changes if Pint Modified Files
+
+    - Action: `stefanzweifel/git-auto-commit-action@v4`
+    - Purpose: Commit linting changes and push them back to the repository.
+
+    ```yaml
+    - name: Commit and push changes if Pint modified files
+      uses: stefanzweifel/git-auto-commit-action@v4
+      with:
+        commit_message: Fix linting
+        skip_fetch: true
+    ```
