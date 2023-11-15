@@ -7,3 +7,5 @@ Toysnt is an online store where you can buy toys and destroy them with different
 - [Programming rules](https://github.com/msosav/Toysnt/wiki/Programming-rules "Programming rules")
 - [Interesting funcionalities](https://github.com/msosav/Toysnt/wiki/Interesting-functionalities "Interesting functionalities")
 - [Screenshots](https://github.com/msosav/Toysnt/wiki/Screenshots "Screenshots")
+- [GitHub Actions](https://github.com/msosav/Toysnt/wiki/GitHub-Actions "GitHub Actions")
+- [Tests](https://github.com/msosav/Toysnt/wiki/Tests "Tests")
