@@ -11,11 +11,11 @@ We offer the rewarding possibility of seeing your childhood toys destroyed in wa
 
 ## Class diagram
 
-![DiagramaDeClases-Page-1 drawio](https://github.com/msosav/Toysnt/assets/85181687/a9793512-0d0d-4631-a510-0dbdb87fa863)
+![DC](https://github.com/msosav/Toysnt/assets/85181687/0a45f85c-20d0-466a-a3c0-217bf6d53832)
 
 ## Architecture diagram
 
-![Diagrama de arquitectura](https://github.com/msosav/Toysnt/assets/85181687/289aadd8-bda0-4ea3-972a-a12463ea2c43)
+![DA](https://github.com/msosav/Toysnt/assets/85181687/8de74f31-9064-4f10-98d5-873ab5879279)
 
 ### Dependencies
 
